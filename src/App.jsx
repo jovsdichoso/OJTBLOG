@@ -326,7 +326,7 @@ const BloggerOJTProfile = () => {
           <Wrench className="text-blue-600 shrink-0" />
           <div>
             <h4 className="font-bold text-sm uppercase">Hardware Maintenance</h4>
-            <p className="text-xs text-gray-500 mt-1">Reformatting PCs, assembling new units, and printer repair.</p>
+            <p className="text-xs text-gray-500 mt-1">Troubleshooting and maintenance of printers.</p>
           </div>
         </div>
         {/* Event Logistics */}
@@ -392,7 +392,7 @@ const BloggerOJTProfile = () => {
             <ShieldCheck size={48} className="text-blue-700 relative" />
           </div>
           <h1 className="text-4xl md:text-6xl font-serif font-bold text-gray-900 tracking-tight leading-none mb-4 uppercase">
-            OJT DISPATCH
+            INTERNSHIP
           </h1>
           <p className="text-gray-400 italic text-sm md:text-lg uppercase tracking-[0.3em]">
             Sorsogon City Police Station
